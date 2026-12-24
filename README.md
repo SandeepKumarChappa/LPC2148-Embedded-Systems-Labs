@@ -33,7 +33,6 @@ LPC2148-Embedded-Systems-Labs/
 ├── 07_I2C_Communication/
 ├── 08_Temperature_Monitoring/
 │
-├── Documentation/
 ├── .gitignore
 └── README.md
 ```
