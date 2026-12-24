@@ -1,114 +1,69 @@
-@'
+﻿# Practical 05: UART Communication Using LPC2148
 
-\# Practical 05: UART Communication Using LPC2148
-
-
-
-\## 1. Aim
+## 1. Aim
 
 To implement serial communication using the UART peripheral of the LPC2148 ARM7 microcontroller with Embedded C programming.
 
+## 2. Hardware and Software Requirements
 
+- LPC2148 ARM7 Microcontroller
+- UART communication interface
+- Serial terminal (if used)
+- Connecting wires
+- Keil µVision IDE
+- Proteus Design Suite
 
-\## 2. Hardware and Software Requirements
-
-\- LPC2148 ARM7 Microcontroller
-
-\- UART communication interface
-
-\- Serial terminal (if used)
-
-\- Keil µVision IDE
-
-\- Proteus Design Suite
-
-
-
-\## 3. Theory
+## 3. Theory
 
 UART (Universal Asynchronous Receiver/Transmitter) is a serial communication protocol used to transmit and receive data between devices.
 
-
-
 The LPC2148 provides two UART interfaces: UART0 and UART1.
-
-
 
 UART communication uses transmit (TX) and receive (RX) signals. Both devices must use compatible communication settings such as baud rate, data bits, parity and stop bits.
 
+## 4. Working Principle
 
+1. Configure the UART pins using the appropriate pin selection settings.
+2. Set the required baud rate.
+3. Configure the UART frame format.
+4. Enable the transmitter and receiver.
+5. Transmit or receive serial data.
+6. Verify the communication through the connected terminal or simulation.
 
-\## 4. Working Principle
+## 5. Program
 
-1\. Configure the UART pins.
+The Embedded C source code is provided in this folder.
 
-2\. Set the required baud rate.
-
-3\. Configure the UART frame format.
-
-4\. Enable the transmitter and receiver.
-
-5\. Transmit or receive serial data.
-
-6\. Verify the communication through the connected terminal or simulation.
-
-
-
-\## 5. Program
-
-Embedded C source code will be included in this folder.
-
-
-
-\## 6. Circuit Diagram
+## 6. Circuit Diagram
 
 Proteus circuit file: `UART.DSN`
 
+Circuit screenshots will be added here.
 
+## 7. Simulation
 
-\## 7. Simulation
-
-The circuit will be simulated using Proteus Design Suite.
-
-
+The circuit is designed for simulation using Proteus Design Suite.
 
 Simulation screenshots and observations will be added after verification.
 
-
-
-\## 8. Expected Result
+## 8. Expected Result
 
 The LPC2148 should successfully transmit and/or receive serial data through the configured UART interface.
 
+## 9. Files in This Folder
 
+- `*.c` – Embedded C source code
+- `UART.DSN` – Proteus circuit design
+- Keil project files – Project configuration, if available
+- `README.md` – Practical documentation
 
-\## 9. Files
+## 10. Conclusion
 
-\- `\*.c` – Embedded C source code
+This practical demonstrates asynchronous serial communication using the UART peripheral of the LPC2148 ARM7 microcontroller.
 
-\- `UART.DSN` – Proteus circuit design
+---
 
-\- Keil project files
-
-\- `README.md` – Practical documentation
-
-
-
-\## 10. Conclusion
-
-This practical demonstrates asynchronous serial communication using the UART peripheral of the LPC2148 microcontroller.
-
-
-
-\---
-
-\*\*Microcontroller:\*\* LPC2148  
-
-\*\*Language:\*\* Embedded C  
-
-\*\*IDE:\*\* Keil µVision  
-
-\*\*Simulation:\*\* Proteus
-
-'@ | Set-Content -Encoding UTF8 README.md
-
+**Microcontroller:** LPC2148  
+**Language:** Embedded C  
+**IDE:** Keil µVision  
+**Simulation:** Proteus

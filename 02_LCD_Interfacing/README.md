@@ -1,108 +1,74 @@
-@'
+﻿# Practical 02: LCD Interfacing Using LPC2148
 
-\# Practical 02: LCD Interfacing Using LPC2148
+## 1. Aim
 
+To interface a 16x2 LCD with the LPC2148 ARM7 microcontroller and display characters and messages using Embedded C programming.
 
+## 2. Hardware and Software Requirements
 
-\## 1. Aim
+- LPC2148 ARM7 Microcontroller
+- 16x2 LCD Display
+- Connecting wires
+- Current-limiting resistor or contrast adjustment potentiometer, as required by the circuit
+- Keil µVision IDE
+- Proteus Design Suite
 
-To interface an LCD with the LPC2148 ARM7 microcontroller using Embedded C programming.
+## 3. Theory
 
+An LCD (Liquid Crystal Display) is an electronic display module used to display characters, numbers and messages.
 
+The LPC2148 communicates with the LCD through GPIO pins. A 16x2 LCD can operate in either 4-bit or 8-bit communication mode.
 
-\## 2. Hardware and Software Requirements
+The LCD uses three control signals:
 
-\- LPC2148 ARM7 Microcontroller
+- RS – Register Select
+- RW – Read/Write
+- EN – Enable
 
-\- 16x2 LCD Display
+The data pins are used to transfer commands and character data to the LCD.
 
-\- Connecting wires
+## 4. Working Principle
 
-\- Keil µVision IDE
+1. Configure the required LPC2148 GPIO pins.
+2. Initialize the LCD using the required command sequence.
+3. Select the command register to send LCD instructions.
+4. Configure the display mode and cursor settings.
+5. Send character data to display the required message.
 
-\- Proteus Design Suite
+## 5. Program
 
+The Embedded C source code is provided in this folder.
 
+## 6. Circuit Diagram
 
-\## 3. Theory
+Proteus circuit file: `lcd_2148.DSN`
 
-An LCD (Liquid Crystal Display) is used to display characters, numbers and messages.
+Circuit screenshots will be added here.
 
+## 7. Simulation
 
+The circuit is designed for simulation using Proteus Design Suite.
 
-The LPC2148 communicates with the LCD through GPIO pins. The LCD can operate in 4-bit or 8-bit mode.
+Simulation screenshots and observations will be added after verification.
 
+## 8. Expected Result
 
+The 16x2 LCD should successfully display the programmed text or message.
 
-\## 4. Working Principle
+## 9. Files in This Folder
 
-1\. Configure the required GPIO pins.
+- `lcd.c` – Embedded C source code
+- `lcd_2148.DSN` – Proteus circuit design
+- `LCD_LPC2148.uvproj` – Keil project configuration
+- `README.md` – Practical documentation
 
-2\. Initialize the LCD.
+## 10. Conclusion
 
-3\. Send commands to configure the display.
+This practical demonstrates LCD interfacing and GPIO-based peripheral communication using the LPC2148 ARM7 microcontroller.
 
-4\. Send character data to display text.
+---
 
-5\. Display the required message.
-
-
-
-\## 5. Program
-
-Embedded C source code will be included in this folder.
-
-
-
-\## 6. Circuit Diagram
-
-Proteus circuit file: `lcd\_2148.DSN`
-
-
-
-\## 7. Simulation
-
-The circuit will be simulated using Proteus Design Suite.
-
-
-
-Simulation screenshots will be added after verification.
-
-
-
-\## 8. Expected Result
-
-The LCD should display the programmed text or message.
-
-
-
-\## 9. Files
-
-\- `\*.c` – Embedded C source code
-
-\- `lcd\_2148.DSN` – Proteus circuit design
-
-\- Keil project files
-
-\- `README.md` – Practical documentation
-
-
-
-\## 10. Conclusion
-
-This practical demonstrates LCD interfacing and GPIO-based peripheral communication using the LPC2148 microcontroller.
-
-
-
-\---
-
-\*\*Microcontroller:\*\* LPC2148  
-
-\*\*Language:\*\* Embedded C  
-
-\*\*IDE:\*\* Keil µVision  
-
-\*\*Simulation:\*\* Proteus
-
-'@ | Set-Content -Encoding UTF8 README.md
-
+**Microcontroller:** LPC2148  
+**Language:** Embedded C  
+**IDE:** Keil µVision  
+**Simulation:** Proteus
