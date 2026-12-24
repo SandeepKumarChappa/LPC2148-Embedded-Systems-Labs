@@ -1,0 +1,33 @@
+@'
+# Keil generated files
+Objects/
+Listings/
+*.o
+*.obj
+*.axf
+*.hex
+*.elf
+*.map
+*.lst
+*.lnp
+*.bak
+*.dep
+*.crf
+*.iex
+*.uvguix.*
+*.uvgui.*
+
+# Proteus generated files
+*.workspace
+*.pdsbak
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.log
+
+# Windows
+Thumbs.db
+Desktop.ini
+'@ | Set-Content -Encoding UTF8 .gitignore
