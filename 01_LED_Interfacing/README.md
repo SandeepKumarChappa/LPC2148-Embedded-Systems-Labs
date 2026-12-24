@@ -1,5 +1,4 @@
-@'
-
+﻿
 \# Practical 01: LED Interfacing Using LPC2148
 
 
@@ -105,6 +104,4 @@ The practical demonstrates GPIO configuration and digital output control using t
 \*\*IDE:\*\* Keil µVision  
 
 \*\*Simulation:\*\* Proteus
-
-'@ | Set-Content -Encoding UTF8 README.md
 
